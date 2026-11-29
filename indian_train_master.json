@@ -1,5 +1,19 @@
 [
   {
+    "id": "1.9.0",
+    "force_update": false,
+    "title": "YOUR STATION OPENS FASTER!",
+    "message": "We made the game start much quicker. Your station is ready to play as soon as you open the game, even on slow internet.",
+    "points": [
+      "🚀 Faster Start: The game now opens straight to your station with no long waiting screen.",
+      "📶 Works Better on Slow Internet: A weak connection no longer slows down opening the game.",
+      "🎬 Smooth Reward Videos: Reward videos now get ready quietly in the background while you play.",
+      "🛒 Shop Ready in Background: PRO and shop features load without making you wait.",
+      "⚙️ Smoother Station: Bug fixes and stability improvements across the game."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.train_traffic_manager"
+  },
+  {
     "id": "1.8.0",
     "force_update": false,
     "title": "COLLECTING COINS IS EASIER!",
