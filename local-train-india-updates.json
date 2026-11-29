@@ -1,5 +1,20 @@
 [
   {
+    "id": "1.3.0",
+    "force_update": false,
+    "title": "⏸️ New Pause Menu, Quick Feedback & More Games (v1.3.0)",
+    "message": "This update gives the pause menu a fresh new look and makes it easier to talk to us. You can now send feedback during a trip and find more games from our studio.",
+    "points": [
+      "⏸️ NEW: A brand new pause menu. It looks cleaner and more modern, and everything is easier to tap.",
+      "🗺️ See your trip at a glance. The pause menu shows how far along the route you are, your next stop, your score, distance, stops and speed.",
+      "🎵 Easy sound switches. Turn music and sounds on or off with simple switches in the pause menu.",
+      "💬 NEW: Send feedback while you drive. Tap Send Feedback in the pause menu to report a bug or ask for a new line or feature.",
+      "🎮 NEW: More from DevDuo. Find more train games and useful apps from our studio, right from the update screen.",
+      "🔧 Smoother menus, small visual fixes and general stability improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.local_train_india"
+  },
+  {
     "id": "1.2.0",
     "force_update": false,
     "title": "🚆 Busier Lines, Train Races & Smart Signals (v1.2.0)",
