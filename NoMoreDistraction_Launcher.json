@@ -1,5 +1,24 @@
 [
   {
+    "id": "9.1.0",
+    "force_update": false,
+    "title": "🔄 Profiles: One Phone, Many Modes!",
+    "message": "Your phone can now behave differently at work, at home and at night. Create profiles with their own apps, limits and theme, and let them switch on their own through the day.",
+    "points": [
+      "👤 Profiles: Create profiles like Work, Home, Sleep, Study or Gym, each with its own name and icon.",
+      "📱 Separate Setup for Each: Every profile keeps its own pinned apps, hidden apps, app locks, mindful intercepts, doom-scroll alarm, time before opening and theme.",
+      "✨ Easy Start: Copy your current setup into a new profile, or start clean for a calm Sleep or Focus mode.",
+      "⏰ Mode Scheduler: Plan your day, like Work from 9 to 5 and Sleep from 10 PM to 6 AM, and your phone switches profile on its own.",
+      "📅 Your Days, Your Way: Choose weekdays, weekends, every day or any days you like. Night blocks can run past midnight.",
+      "👆 Quick Switch: Tap the new profile icon next to your notifications to change profile in one tap.",
+      "🤝 You Stay in Control: If you switch by hand, the scheduler waits until the next block starts.",
+      "🔒 Safe and Shared: Your password, notes, to-dos, stats and Focus Garden stay the same in every profile.",
+      "💎 PRO: Unlock unlimited profiles and unlimited schedule blocks for a full day plan.",
+      "✨ Smoother performance and small bug fixes."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.smoothlauncher"
+  },
+  {
     "id": "9.0.0",
     "force_update": false,
     "title": "🌱 Focus Garden: Watch Your Focus Grow!",
