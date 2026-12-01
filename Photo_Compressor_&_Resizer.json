@@ -1,5 +1,19 @@
 [ 
   {
+    "id": "1.18.0",
+    "force_update": false,
+    "title": "⚡ Pick Your Photo Size in One Tap",
+    "message": "Need your photo under 50 KB or 200 KB for a form or website? You don't have to type it anymore. Just tap the size you need and your photo is ready.",
+    "points": [
+      "⚡ One-Tap Sizes: In Target Size, tap 20 KB, 50 KB, 100 KB, 200 KB, 500 KB or 1 MB and the photo is compressed right away.",
+      "📚 Works for Many Photos Too: The same quick sizes are in Batch, so all your photos fit the size you need together.",
+      "✍️ Your Own Size: Need a different size? Just type it in the box at the top, like 75 KB.",
+      "👉 Easy to Find: Swipe the row of sizes left or right to see them all.",
+      "🚀 Smoother Experience: Small fixes and improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.photocompressor"
+  },
+  {
     "id": "1.17.1",
     "force_update": false,
     "title": "⭐ Save Your Favourite Settings",
