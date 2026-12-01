@@ -1,5 +1,18 @@
 [
   {
+    "id": "1.17.0",
+    "force_update": false,
+    "title": "🎵 Music Settings Update! 🚂",
+    "message": "Welcome to Version 1.17.0! We listened to your feedback and made the game music easier to control.",
+    "points": [
+      "🔇 Mute Is Remembered: If you turn off the music, it now stays off even after you close and reopen the game.",
+      "🔊 No More Loud Jumps: Turning music back on now plays at the normal, comfortable volume.",
+      "🎶 Your Choice, Every Time: The game keeps your music setting just the way you left it.",
+      "⚡ Faster & Stable: General improvements and bug fixes for a smoother ride."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.railjunction"
+  },
+  {
     "id": "1.16.0",
     "force_update": false,
     "title": "🛠️ Smoother & Fairer Rewards Update! 🚂",
