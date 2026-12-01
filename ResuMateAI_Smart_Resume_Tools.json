@@ -1,5 +1,19 @@
 [
   {
+      "id": "1.25.0",
+      "force_update": false,
+      "title": "✨ New Update: Smarter AI Resume Import! 🚀",
+      "message": "We made AI resume import more reliable. Your resume is now saved only when the AI reads your details successfully, so no more empty resumes in your list.",
+      "points": [
+        "🤖 Smarter AI Import: Your resume is saved only after the AI fills in your details.",
+        "🧹 No Blank Resumes: If the internet drops or the AI fails, no empty resume is left behind.",
+        "📂 Fairer Resume Limit: Failed imports no longer use up your free resume slots.",
+        "💬 Clearer Messages: We now tell you clearly when your text or PDF can't be read.",
+        "✨ Bug Fixes & Speed: Improved stability and made the app smoother."
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.devduos.resumateai"
+  },
+  {
       "id": "1.24.0",
       "force_update": false,
       "title": "✨ New Update: A Clearer Premium Screen! 🚀",
