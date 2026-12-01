@@ -1,5 +1,20 @@
 [
   {
+    "id": "1.5.0",
+    "force_update": false,
+    "title": "🚇 New City: Ahmedabad Metro!",
+    "message": "Ahmedabad and Gandhinagar are here! Drive 3 new lines and try the new Ahmedabad train.",
+    "points": [
+      "🚇 Ahmedabad Metro: Drive the North–South Line from APMC past Motera Stadium all the way to Mahatma Mandir in Gandhinagar. 35 stations!",
+      "🔵 East–West Line: Go from Thaltej Gam to Vastral Gam. Cross the Sabarmati river and go underground below the old city at Kalupur.",
+      "🏙️ GIFT City Line: A short trip from GNLU past PDEU, over the river to GIFT City.",
+      "🔄 Change Lines: Switch between lines at Old High Court and GNLU, just like the real metro.",
+      "🚆 New Train: The Ahmedabad metro train is here. Use it on any route, even the ones you build yourself.",
+      "🛠️ Small Fixes: Smoother play and small improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.metro_driver_india"
+  },
+  {
     "id": "1.4.0",
     "force_update": false,
     "title": "🚇 New City: Lucknow Metro!",
