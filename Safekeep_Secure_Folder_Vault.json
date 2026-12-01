@@ -1,5 +1,22 @@
 [
      {
+       "id": "8.2.0",
+       "title": "Move & Copy Between Profiles 🔁",
+       "message": "Now you can move or copy your files from one profile to another in just a few taps. Great for sharing a document with a family member's profile or keeping things organised.",
+       "points": [
+         "📤 Move to Profile: Tap the ⋮ menu on any file and choose Move to Profile to send it to another profile.",
+         "📑 Copy to Profile: Choose Copy to Profile to give another profile its own copy of the file.",
+         "🧩 Separate Copies: Each copy is its own file, so deleting it in one profile won't remove it from the other.",
+         "📁 Bring the Folder Too: If the file is in a folder, tick the box to create the same folder in the other profile.",
+         "🏷️ Smart Folder Names: If that profile already has a folder with the same name, the new one gets a name like Work-moved-1, and we show you a note so you know.",
+         "🔐 Stays Encrypted: Files stay fully encrypted while moving or copying, and file passwords are kept.",
+         "☁️ Synced Everywhere: Moves and copies sync with Google Drive to your other devices.",
+         "🛠️ Small fixes and better performance."
+       ],
+       "url": "https://play.google.com/store/apps/details?id=com.devduos.encryptedphotosvideoshider",
+       "force_update": false
+     },
+     {
        "id": "8.1.0",
        "title": "Recycle Bin ♻️",
        "message": "Deleted something by mistake? No worries. Deleted files and profiles now go to the Recycle Bin and stay there for 30 days, so you can bring them back anytime.",
