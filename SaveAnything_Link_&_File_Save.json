@@ -1,5 +1,24 @@
 [
   {
+    "id": "1.15.0",
+    "force_update": false,
+    "title": "💾 Backup & Restore Is Here",
+    "message": "Keep your saves safe forever. Put your whole vault into one backup file and bring it back on any phone. Your links, notes, photos, videos and files all come with it.",
+    "points": [
+      "📦 One File for Everything: Go to Insights → Backup & Restore and tap Create backup file. Your links, notes, photos, videos, files, folders, tags, favorites and reminders are saved in one .saveanything file.",
+      "☁️ Keep It Safe: Share the backup to Google Drive or email, or tap Save as file to keep it anywhere you like.",
+      "📲 Move to a New Phone: Tap Import a backup file on your new phone and everything comes back, photos and videos included.",
+      "✅ Pick What to Import: See every item before importing. Untick anything you don't want.",
+      "🔁 Nothing Gets Replaced: If a name is already used, the new item is renamed to Name - 1, Name - 2 and so on.",
+      "👀 Spot Repeats: Items you already have are marked Already in vault, and one tap skips them all.",
+      "📥 Imported Tag: Turn it on to put all imported items in their own Imported tag, so you can find them in one tap.",
+      "🔒 Locked Stays Locked: Locked items need your PIN to back up and to import, so your private saves stay private.",
+      "↔️ Full Names: Long folder and tag names now scroll sideways so you can read the whole name.",
+      "🛠️ Small fixes and improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.saveanything"
+  },
+  {
     "id": "1.14.0",
     "force_update": false,
     "title": "📊 Tap Your Insights to See Your Items",
