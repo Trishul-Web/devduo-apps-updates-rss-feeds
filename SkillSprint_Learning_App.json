@@ -1,5 +1,19 @@
 [
   {
+    "id": "6.12.0",
+    "force_update": false,
+    "title": "🔥 See All Trending Courses! 📚",
+    "message": "You can now see every trending course in one place. Tap \"See All\" next to Trending Now on the Explore screen and start learning.",
+    "points": [
+      "🔥 See All Now Works: Tap \"See All\" on Trending Now to see the full list of popular courses.",
+      "📚 Everything in One Place: Scroll through all trending courses on one easy page.",
+      "🔖 Save with One Tap: Save or unsave any course right from the Trending list.",
+      "🔄 Always in Sync: Courses you save show up everywhere in the app instantly.",
+      "🚀 Smoother Experience: Small bug fixes and performance improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.skillsprint"
+  },
+  {
     "id": "6.11.0",
     "force_update": false,
     "title": "⚡ Smoother, Faster, More Reliable! 🚀",
