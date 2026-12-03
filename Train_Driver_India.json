@@ -1,5 +1,21 @@
 [
     {
+        "id": "1.11.0",
+        "force_update": false,
+        "title": "🔊 Better sounds & a new pause menu (v1.11.0)",
+        "message": "Engine failure now sounds real, and the pause menu is cleaner and easier to read!",
+        "points": [
+            "🔇 When your engine fails, its sound now stops, so you know it has really lost power.",
+            "🚂 After you couple the relief engine, you now hear the relief engine, not the failed one.",
+            "⬅️ Pause menu: your train is now shown from the left, engine first, so you can read it easily.",
+            "🎛️ New Sound and Headlight cards in the pause menu with a clean look.",
+            "💡 Bigger glowing headlight control. Tap Reset to put the lamp back in place.",
+            "💾 Your saved journeys and activities still work.",
+            "✨ Small fixes and improvements."
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.devduo.train_driver_india"
+    },
+    {
         "id": "1.10.1",
         "force_update": false,
         "title": "🚨 Engine failure is here! (v1.10.1)",
