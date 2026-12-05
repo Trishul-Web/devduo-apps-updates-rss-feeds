@@ -1,5 +1,24 @@
 [
   {
+    "id": "3.2.0",
+    "force_update": false,
+    "title": "✂️ New: Crop and Swap Your Card Images!",
+    "message": "Version 3.2.0 makes your cards look neater. Crop every image before it goes on your card, make the front and back the same size, and swap sides with one tap.",
+    "points": [
+      "Crop Every Image: After you add an image from the Camera, Gallery or a PDF, a crop screen opens so you can cut out just the card.",
+      "Easy Cropping: Drag the corners to resize, drag the sides to adjust one edge, or drag inside the box to move it.",
+      "Match the Other Side: If your card already has a back image, tap Match Back when adding the front (or Match Front when adding the back). The crop box takes the exact same shape, so both sides fit perfectly.",
+      "Shape Guide: While cropping freely, a yellow dashed box shows the shape of the other side so you can line it up by hand. You can turn it off with the switch.",
+      "Ready-Made Shapes: Choose Card, Card Tall, Square, A4, Full or Free, whatever suits your document.",
+      "Rotate: Image sideways? Tap the rotate button at the top to turn it.",
+      "Skip or Cancel: Tap Skip to use the full image as it is, or tap X to go back without changing anything.",
+      "Swap Front and Back: Added the images the wrong way round? Tap the swap button between Front and Back in the Studio to switch them.",
+      "Undo Swap: Tap Undo on the message that pops up to switch them back.",
+      "Your Old Cards Are Safe: Images already on your cards stay exactly as they are."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.docu3d"
+  },
+  {
     "id": "3.1.0",
     "force_update": false,
     "title": "🛡️ New: Expiry Guard Reminders!",
