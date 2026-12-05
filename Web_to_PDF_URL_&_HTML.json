@@ -1,5 +1,21 @@
 [
   {
+    "id": "2.14.0",
+    "force_update": false,
+    "title": "📖 New: Reader Mode with Themes!",
+    "message": "Only want the article, not the whole website? Tap the new READER button in Preview to get a clean page with just the title, text and images. Then read and save it in Light, Sepia or Dark.",
+    "points": [
+      "📖 Reader Mode: One tap keeps only the main article and removes menus, ads, sidebars and footers.",
+      "🎨 Pick a Theme: Choose Light, Sepia, Dark or High Contrast, whatever is easiest on your eyes.",
+      "🔠 Text Size: Make the text S, M, L or XL. Changes show on the page right away.",
+      "📄 Saves As You See It: Your PDF or image looks exactly like the Reader page on your screen.",
+      "🌐 Works for Many Websites: In multi-website merge, each website can have its own theme and text size.",
+      "↩️ Easy to Turn Off: Tap TURN OFF anytime to get the original page back.",
+      "⚡ Bug fixes and smoother performance."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.web_to_pdf"
+  },
+  {
     "id": "2.13.0",
     "force_update": false,
     "title": "🧹 New: Clean Page in One Tap!",
