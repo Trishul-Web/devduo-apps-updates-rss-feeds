@@ -1,5 +1,18 @@
 [
   {
+    "id": "1.20.0",
+    "force_update": false,
+    "title": "🛡️ Your Workout Progress Is Now Safe!",
+    "message": "Pressed back by mistake during a workout? No worries. The app now pauses and asks you first, so your finished stretches are never lost.",
+    "points": [
+      "⏸️ Smart Pause: Press back during a workout and it pauses right away. Nothing is lost.",
+      "💾 Save & Finish: Already done a few stretches? Save them with one tap. Your XP and streak still count.",
+      "▶️ Keep Going: Changed your mind? Tap Keep Going and your timer continues from the exact second.",
+      "🛠️ Fixes: Small improvements to make the app smoother and more reliable."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.tenminstretch"
+  },
+  {
     "id": "1.19.0",
     "force_update": false,
     "title": "👑 Get Your PRO Back with One Tap!",
