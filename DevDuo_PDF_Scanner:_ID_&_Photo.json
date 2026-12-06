@@ -1,5 +1,20 @@
 [
   {
+    "id": "8.18.0",
+    "title": "Faster Text Reading",
+    "message": "Reading text from your scans is now much faster! Big photos from your camera are now read quickly, even on phones with less memory.",
+    "force_update": false,
+    "points": [
+      "⚡ Faster Text Reading: Get the text from your photos and scans in less time.",
+      "📸 Big Photos Made Easy: Large camera photos no longer slow the app down.",
+      "🤖 Quicker Tools: AI Chat, Translate and Extract Text get ready faster.",
+      "📊 Scan to Excel: Tables from big photos are read more reliably.",
+      "🧾 Clear Receipts: Long receipts are still read clearly.",
+      "⚙️ Small fixes and improvements for a smoother experience."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.pdfscannerpro"
+  },
+  {
     "id": "8.17.0",
     "title": "Your Recent Scans on Home",
     "message": "Finding your documents is now quicker! Your latest scans now show right on the Home screen with big, clear previews.",
