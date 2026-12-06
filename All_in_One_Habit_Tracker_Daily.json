@@ -1,5 +1,23 @@
 [
   {
+    "id": "1.15.0",
+    "force_update": false,
+    "title": "🎯 Daily Goals, Undo and Weekly Insights!",
+    "message": "Set goals for your habits, fix mistakes in one tap, and see how your week went.",
+    "points": [
+      "🎯 Daily Goals: Set a target like 8 glasses or 10,000 steps. A ring fills as you log, with a fun celebration when you reach it.",
+      "🔥 Smarter Streaks: Streaks and Year in Pixels now count the days you reach your goal.",
+      "↩️ Undo Mistakes: Tapped by mistake? Tap Undo within 5 seconds to bring back a log, edit or delete.",
+      "🗑️ Trash: Deleted habits, events and milestones stay in Trash for 7 days, so you can restore them anytime. Open it from Analytics.",
+      "📁 Folder Undo: Deleted a folder by mistake? Tap Undo to bring it back with everything inside.",
+      "📅 Edit Past Days: Forgot to log yesterday? Fix any past day's value from a simple calendar.",
+      "📊 Weekly Insights: Open it from Analytics to see your best day, your most steady habit, what's slipping and how your week compares with the last. Share it as an image too!",
+      "⚙️ Your Choice: Turn the confetti or the Undo bar on or off anytime from Analytics.",
+      "🔒 Your Data Is Safe: All your trackers, logs, streaks and settings stay exactly as they were."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.all_in_one_tracker"
+  },
+  {
     "id": "1.14.0",
     "force_update": false,
     "title": "🎉 Getting Started Is Now Easier!",
