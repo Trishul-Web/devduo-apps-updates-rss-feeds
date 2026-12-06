@@ -1,5 +1,22 @@
 [
   {
+    "id": "1.9.0",
+    "force_update": false,
+    "title": "🔥 Version 1.9.0 • Contract Streak Bonus",
+    "message": "Hello, Rail Boss! Keep finishing contracts one after another to build a streak. The longer your streak, the bigger your pay!",
+    "points": [
+      "🔥 Build a Streak: Every contract you finish adds 1 to your streak.",
+      "💰 Bonus Pay: Finish 3 in a row for +10% extra, and 5 or more in a row for +25% extra on every contract.",
+      "👀 See Your Streak: Your streak number now shows at the top of the Station and Contracts screens.",
+      "🏷️ Flame Badge: A small flame on the contract card shows the bonus you will get for finishing it.",
+      "🎉 Instant Popup: After each finished contract, a popup shows your streak and the bonus money you earned.",
+      "⚠️ Careful: Declining a contract resets your streak back to 0, so pick wisely!",
+      "⚡ Stack It Up: The streak bonus also works on Rush Contracts and with the 2x Reward button.",
+      "💬 Tell Us More: Spot something odd? Open Settings → Send Dispatch Feedback and we will look into it."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.american_rail_empire"
+  },
+  {
     "id": "1.8.0",
     "force_update": false,
     "title": "⚡ Version 1.8.0 • Rush Contracts Are Here",
