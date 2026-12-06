@@ -1,5 +1,20 @@
 [
     {
+        "id": "3.6.0",
+        "force_update": false,
+        "title": "✨ A Fresh New Welcome!",
+        "message": "Getting started is now easier than ever. A quick tour shows what the app can do, and you can jump straight to designs made for what you need.",
+        "points": [
+            "👋 Welcome Tour: Three quick screens show how to create, scan safely and print your QR codes.",
+            "🎯 What Do You Need?: Pick Shop, Personal or Event and see ready-made designs that fit you.",
+            "⚡ One Tap Start: Tap any design and it opens ready for your details. Done in seconds.",
+            "⏭️ Skip Anytime: Want to explore on your own? Tap Skip and go straight to the home screen.",
+            "🙌 Fewer Interruptions: No offers or popups until you have made your first QR code.",
+            "🛠️ Smoother & Better: Small design improvements and fixes all around."
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.devduo.qrcodegenerator"
+    },
+    {
         "id": "3.5.0",
         "force_update": false,
         "title": "📦 Smart Bulk Import Is Here!",
