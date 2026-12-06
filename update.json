@@ -1,5 +1,26 @@
 [
   {
+    "id": "12.0.0",
+    "force_update": false,
+    "title": "🚀 New: Projects – Build Websites & Multi-File Code (v12.0.0) ✨",
+    "message": "Your code can now be a real project! Create a Website or Code project, keep all your files together, link them with ./ and run them as one. Perfect for building your first website or a bigger program.",
+    "points": [
+      "🚀 NEW: Projects — Tap New Project in the left file panel and choose Website or Code.",
+      "🌐 Website Projects — Ready templates (Starter, Landing Page, Blank) with HTML, CSS and JS files already linked together.",
+      "👀 Live Website Preview — Open index.html and tap Preview. Your CSS, JS, images and other pages all load together, just like a real website.",
+      "🔗 Link Files with ./ — Type ./ in the editor and pick a file from the suggestion row. No need to remember file names.",
+      "💻 Code Projects — Pick a template or any of 14 languages. Python, JavaScript, Java, C and C++ projects run all their files together, so one file can use code from another.",
+      "📂 Clear File Tree — See every file your project will create before you make it, and project folders get their own colour and label.",
+      "🤖 Explain Error & Fix with AI — When your code fails, tap Explain Error to understand it or Fix with AI to get a corrected version.",
+      "✨ Better AI Answers — DevDuo AI replies now show proper headings, bold text, lists and code boxes with a Copy button.",
+      "⏳ New Run Screen — See what is happening while your code runs, with simple messages if the compiler is busy.",
+      "📁 Smarter File Panel — It now remembers your open folders and highlights the file you are viewing.",
+      "🌐 Internet needed to run code — Website preview works without internet, but running Python, Java, C and other code needs a connection.",
+      "🔧 Stability improvements and bug fixes."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.programmingfileviewer"
+  },
+  {
     "id": "11.13.0",
     "force_update": false,
     "title": "🏆 New: Practice Arena – Daily Coding Challenges (v11.13.0) ✨",
