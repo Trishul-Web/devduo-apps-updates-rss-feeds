@@ -1,5 +1,21 @@
 [
   {
+    "id": "6.19.0",
+    "force_update": false,
+    "title": "🔍 Compare Two PDFs",
+    "message": "Got a new version of an agreement, form or notice? Now you can compare it with the old one and see exactly what changed, without reading every line yourself.",
+    "points": [
+      "🔍 Compare PDFs: Go to Tools, tap 'Compare PDFs' and pick the old and the new PDF. The app reads both and finds the differences for you.",
+      "🎨 Color Marks: Red shows removed text, green shows new text and orange shows lines that were changed.",
+      "🔗 Scroll Together: Both PDFs move together as you scroll. Turn this off if you want to scroll each one on its own.",
+      "🔎 Big Single View: Tap 1 or 2 to see only one PDF on the full screen, and zoom in to read small text.",
+      "📋 Change List: Tap Removed, Added or Changed to see all those changes in a clean list. Tap any one to jump straight to it.",
+      "🧰 Power Tools: While reading a PDF, open Power Tools and tap 'Compare PDFs'. Your open PDF is already selected.",
+      "🔧 Under-the-hood stability and performance improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.pdfviewer"
+  },
+  {
     "id": "6.18.0",
     "force_update": false,
     "title": "💧 Safe Share Watermark",
