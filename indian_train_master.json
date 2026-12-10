@@ -1,5 +1,20 @@
 [
   {
+    "id": "1.10.0",
+    "force_update": false,
+    "title": "NEW: 2X RUSH HOUR BOOST!",
+    "message": "Earn coins faster with the new Rush Hour Boost. Tap the 2X button in the bottom bar and every coin you collect is doubled for 5 minutes.",
+    "points": [
+      "🔥 2X Rush Hour: Tap the new 2X button at the bottom and double all the coins you collect for 5 minutes.",
+      "⏱️ Comes Back Again: After each boost, Rush Hour is ready again in 20 minutes.",
+      "🎉 Bonus Celebration: See your extra coins count up on screen every time you collect during Rush Hour.",
+      "🏨 Works Everywhere: Retiring Rooms, Platforms and the Ticket Counter all pay double during the boost.",
+      "💾 Never Lost: Your boost timer keeps running even if you close the game.",
+      "⚙️ Smoother Station: Cleaner bottom bar, bug fixes and stability improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.train_traffic_manager"
+  },
+  {
     "id": "1.9.0",
     "force_update": false,
     "title": "YOUR STATION OPENS FASTER!",
