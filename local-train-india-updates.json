@@ -1,5 +1,23 @@
 [
   {
+    "id": "2.0.1",
+    "force_update": false,
+    "title": "🏆 Career Mode, Train Garage, Upgrades & Daily Rewards (v2.0.1)",
+    "message": "Our biggest update yet! Play endless Career levels, earn coins, collect your own trains, upgrade them and come back every day for rewards.",
+    "points": [
+      "🏆 NEW: Career Mode. Endless levels, each with a new route, time of day and weather. Levels get longer as you go.",
+      "🚆 NEW: Choose your train before every level. Drive your own trains, or try any other train by watching a short video.",
+      "🪙 NEW: Coins. Earn coins on every completed trip in Career and Custom (up to 1,000 per trip). Watch a short video to double them.",
+      "🏪 NEW: Train Garage. View every train in a new showroom and buy the ones you like, from 2 to 5 lakh coins each.",
+      "⚡ NEW: Train upgrades. Every train has its own acceleration and braking. Upgrade your trains up to 150% for quicker starts and sharper stops.",
+      "🎯 NEW: Goal train. Pick the train you are saving for and see exactly how many coins you still need.",
+      "🎁 NEW: Daily Rewards. Claim your daily streak, play 5 daily missions and open 5 treasure chests every day.",
+      "🔧 NEW: Train Workshop. Pick any train and finish 50 build missions to make it yours without spending coins.",
+      "✨ New Drive screen, new level complete screen with stars and rewards, and many smaller improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.local_train_india"
+  },
+  {
     "id": "1.3.0",
     "force_update": false,
     "title": "⏸️ New Pause Menu, Quick Feedback & More Games (v1.3.0)",
