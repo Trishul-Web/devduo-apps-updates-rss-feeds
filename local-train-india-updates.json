@@ -1,5 +1,18 @@
 [
   {
+    "id": "2.1.0",
+    "force_update": false,
+    "title": "🔧 Build Trains Faster & Cleaner Coins (v2.1.0)",
+    "message": "Getting your dream train is now quicker! Building a train in the Workshop now takes only 30 missions, and coin amounts are easier to read.",
+    "points": [
+      "🔧 Train Workshop is faster. Finish just 30 build missions (was 50) to make any train yours without spending coins.",
+      "✅ Already building a train? Your progress is safe. If you were close to the end, your next mission finishes it.",
+      "🪙 Coins are easier to read. Big amounts now show as 1.1K, 1.1M or 1.1B instead of long numbers.",
+      "✨ Small improvements and fixes for a smoother ride."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.local_train_india"
+  },
+  {
     "id": "2.0.1",
     "force_update": false,
     "title": "🏆 Career Mode, Train Garage, Upgrades & Daily Rewards (v2.0.1)",
