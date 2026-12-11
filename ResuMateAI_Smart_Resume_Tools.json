@@ -1,5 +1,19 @@
 [
   {
+    "id": "1.26.0",
+    "force_update": false,
+    "title": "⚡ New Update: Faster Chat with Resume! 🚀",
+    "message": "We made Chat with Resume faster and lighter. The AI now reads your resume more efficiently, so you get quicker and more complete answers.",
+    "points": [
+      "⚡ Faster Replies: The AI answers your resume questions much quicker.",
+      "📄 Lighter Chats: Your resume is sent only once per message, not twice.",
+      "📱 Better On-Device AI: Smoother answers when using AI on your phone.",
+      "✂️ No More Cut-Offs: Long resumes are less likely to get trimmed during chat.",
+      "✨ Bug Fixes & Speed: Improved stability and made the app smoother."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.resumateai"
+  },
+  {
       "id": "1.25.0",
       "force_update": false,
       "title": "✨ New Update: Smarter AI Resume Import! 🚀",
