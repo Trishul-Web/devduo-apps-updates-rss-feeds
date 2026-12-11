@@ -1,5 +1,25 @@
 [
     {
+        "id": "2.0.0",
+        "force_update": false,
+        "title": "🎉 Biggest update ever: Levels, Coins, Yard & Rewards (v2.0.0)",
+        "message": "Earn coins on every trip, collect your own engines and coaches, and come back daily for rewards!",
+        "points": [
+            "▶️ New START GAME screen: Levels, Custom, Famous Trains, Activities, Saved, Yard and Rewards in one place.",
+            "🪜 Levels: endless real routes. Each level gets a little harder with skip stations, bankers, loco change and engine failure.",
+            "🚄 Famous Trains: pick a famous express and drive its full real route from start to end.",
+            "🪙 Coins: get 300 coins for every station you finish, up to 3,000 per trip. Watch an ad to double them!",
+            "🏭 Yard: buy engines, coaches and wagons one by one with your coins and keep them forever.",
+            "🛠️ Build: don't have enough coins? Finish 30 short rides to build any vehicle.",
+            "🎁 Rewards: 7-day login streak, 5 daily missions and 5 treasure boxes every day.",
+            "🔓 You start with the WDM-3A engine and Utkrisht coaches. Unlock more from the Yard, or try any vehicle for one trip with an ad.",
+            "💎 Premium players get every engine and coach unlocked, with no ads.",
+            "💾 Your saved journeys and activities still work.",
+            "✨ Faster menus, small fixes and improvements."
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.devduo.train_driver_india"
+    },
+    {
         "id": "1.11.0",
         "force_update": false,
         "title": "🔊 Better sounds & a new pause menu (v1.11.0)",
