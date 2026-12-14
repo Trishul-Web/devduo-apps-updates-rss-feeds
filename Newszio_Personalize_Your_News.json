@@ -1,5 +1,19 @@
 [
   {
+      "id": "2.20.0",
+      "force_update": false,
+      "title": "A Smarter Feed Just for You! 🎯",
+      "message": "Newszio now understands your interests better. Your Home feed shows the topics you really like, and resetting your interests now gives you a truly fresh start.",
+      "points": [
+        "🎯 Better Topic Matching: Newszio now matches stories to the right topic. For example, a 'Railways' category is no longer mixed up with 'AI' news.",
+        "🧹 Full Reset: Tapping Reset in Personalization now clears all your interests completely, so your feed starts fresh.",
+        "🗑️ No More Old Topics: When you delete a custom category, it also disappears from your interests list.",
+        "✨ Cleaner Interests List: Only the topics you still follow are shown in Personalization.",
+        "⚡ Bug Fixes & Polish: Small improvements for a smoother experience."
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.devduo.devduonewszio"
+  },
+  {
     "id": "2.19.0",
     "force_update": false,
     "title": "Your Newszio, Your Way! ⚙️",
