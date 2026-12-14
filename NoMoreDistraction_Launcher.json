@@ -1,5 +1,24 @@
 [
   {
+    "id": "9.2.0",
+    "force_update": false,
+    "title": "🔁 Swap Suggestions: Replace the Habit!",
+    "message": "Blocking an app is good, but replacing the habit is better. Now when you open a distracting app, your launcher suggests something better to do instead, like a coach, not a jailer.",
+    "points": [
+      "🔁 Swap Suggestions: When an intercepted app opens, you see better options right on the Take a Breath screen.",
+      "📚 Open This Instead: Pick a better app for each distracting app, like Kindle instead of Instagram, and open it in one tap.",
+      "✅ Do One Task: See your top to-do on the screen and mark it done right there.",
+      "📝 Read Your Notes: Open your latest notes in one tap instead of scrolling.",
+      "🏆 Weekly Score: See how many times you chose something better this week. It starts fresh every Monday.",
+      "🌱 Grow Your Garden: Every better choice also counts as a mindful skip in your Focus Garden.",
+      "⚙️ Easy Setup: Choose your swaps right when you turn on an intercept, or anytime with the new swap button in Mindful Intercepts.",
+      "🎛️ Your Choice: Turn swaps on or off for each app, and choose whether to show your to-dos and notes.",
+      "💎 PRO: Add up to 3 better apps for each distracting app.",
+      "✨ Smoother performance and small bug fixes."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.smoothlauncher"
+  },
+  {
     "id": "9.1.0",
     "force_update": false,
     "title": "🔄 Profiles: One Phone, Many Modes!",
