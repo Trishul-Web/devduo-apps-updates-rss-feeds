@@ -1,5 +1,20 @@
 [
   {
+    "id": "2.0.0",
+    "force_update": false,
+    "title": "🏆 Big Update: Levels, Coins and Daily Rewards!",
+    "message": "Play endless levels, earn coins on every trip, collect daily rewards and buy new metros in the Yard.",
+    "points": [
+      "⭐ Endless Levels: The route is ready for you. Just pick your metro and drive. A new city every level!",
+      "🪙 Coins: Every trip pays coins, up to 2K per trip. Watch a short ad to get 2x.",
+      "🚇 Metro Yard: See every metro in the new hangar. Buy the one you like with your coins.",
+      "🛠️ Build a Metro: Choose a metro, finish 30 missions and it is yours.",
+      "🎁 Daily Rewards: Claim your daily streak, play 5 daily missions and open 5 treasure boxes every day.",
+      "🎨 New Look: New menus, route screens and reward windows. Smoother play and small fixes."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.metro_driver_india"
+  },
+  {
     "id": "1.5.0",
     "force_update": false,
     "title": "🚇 New City: Ahmedabad Metro!",
