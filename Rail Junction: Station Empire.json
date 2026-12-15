@@ -1,5 +1,18 @@
 [
   {
+    "id": "1.18.0",
+    "force_update": false,
+    "title": "🎵 Smoother Music Update! 🚂",
+    "message": "Welcome to Version 1.18.0! The game music now starts gently, so it's easier on your ears.",
+    "points": [
+      "🎶 Gentle Start: Each song now slowly gets louder over 2 seconds instead of starting at full volume.",
+      "🔊 No Sudden Loud Sounds: When a new song begins, it won't surprise you with a loud start anymore.",
+      "🔇 Mute Still Works: If you turned the music off, it stays off just like before.",
+      "⚡ Faster & Stable: General improvements and bug fixes for a smoother ride."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.railjunction"
+  },
+  {
     "id": "1.17.0",
     "force_update": false,
     "title": "🎵 Music Settings Update! 🚂",
