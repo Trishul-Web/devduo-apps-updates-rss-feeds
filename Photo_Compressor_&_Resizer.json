@@ -1,5 +1,19 @@
 [ 
   {
+    "id": "1.19.0",
+    "force_update": false,
+    "title": "✨ See Everything the App Can Do",
+    "message": "The home screen now has a beautiful sliding showcase. It shows all the tools in the app, so you can find the right one in seconds. Just tap a slide to start.",
+    "points": [
+      "🎞️ New Showcase: Slides at the top of the home screen show every tool, and they move by themselves.",
+      "👆 Tap to Open: Tap any slide to open that tool right away, like Camera, Batch, Resize or Combine.",
+      "📊 Your Savings: See how many photos you have compressed and how much space you have saved, right on the first slide.",
+      "🔒 Hidden Gems: Find helpful extras like ZIP and PDF export, Compare, Heatmap, Smart Auto and privacy options.",
+      "🚀 Smoother Experience: Cleaner home design, small fixes and improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.photocompressor"
+  },
+  {
     "id": "1.18.0",
     "force_update": false,
     "title": "⚡ Pick Your Photo Size in One Tap",
