@@ -1,5 +1,23 @@
 [
   {
+    "id": "1.16.0",
+    "force_update": false,
+    "title": "🖼️ Add Your Own Cover Images",
+    "message": "Make every save look beautiful. Now you can add a picture to any link, note, file or video, so your vault is easier to see and find.",
+    "points": [
+      "🖼️ Cover for Everything: When adding or editing an item, tap Add from gallery under Cover and pick any photo.",
+      "✂️ Crop It Your Way: Drag and pinch to choose the part you like. What you see in the box is exactly how the card will look.",
+      "🔗 Get Link Thumbnail: Removed a link's picture by mistake? Tap Get thumbnail from link to bring it back.",
+      "🔄 Change or Remove Anytime: Tap Change to pick a new cover, or Remove to go back to the normal icon.",
+      "💾 Covers in Backups: Your covers are now saved in backup files and come back when you import them on any phone.",
+      "🧹 Saves Space: Covers are stored small but sharp, and old covers are cleaned up when you change or delete them.",
+      "📌 Cards Stay in Place: Editing an item no longer moves it to a different spot in your list.",
+      "✨ Fresh New Look: New app logo and a colorful SaveAnything title on the Home screen.",
+      "🛠️ Small fixes and improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.saveanything"
+  },
+  {
     "id": "1.15.0",
     "force_update": false,
     "title": "💾 Backup & Restore Is Here",
