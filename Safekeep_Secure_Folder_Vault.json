@@ -1,5 +1,19 @@
 [
      {
+       "id": "8.3.0",
+       "title": "Edit Your Folders Freely ✏️",
+       "message": "Renaming a folder or changing its emoji is now free for everyone. Keep your vault neat and easy to find, with no upgrade needed.",
+       "points": [
+         "✏️ Rename Folders: Open any folder and tap its name at the top to give it a new name.",
+         "😀 Change Folder Emoji: Tap the big emoji on the folder screen to pick a new one.",
+         "🆓 Free for Everyone: Editing folders no longer needs PRO.",
+         "🐞 Bug Fix: Tapping the folder emoji now opens the edit screen properly.",
+         "🛠️ Small fixes and better performance."
+       ],
+       "url": "https://play.google.com/store/apps/details?id=com.devduos.encryptedphotosvideoshider",
+       "force_update": false
+     },
+     {
        "id": "8.2.0",
        "title": "Move & Copy Between Profiles 🔁",
        "message": "Now you can move or copy your files from one profile to another in just a few taps. Great for sharing a document with a family member's profile or keeping things organised.",
