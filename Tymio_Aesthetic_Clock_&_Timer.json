@@ -1,5 +1,18 @@
 [
   {
+    "id": "3.17.0",
+    "force_update": false,
+    "title": "🗣️ A calmer Talking Clock 🔇",
+    "message": "We made the Talking Clock better. It now speaks only when you are on the clock screen, so it never surprises you anywhere else in the app.",
+    "points": [
+      "📱 Speaks Only on the Clock: Tymio talks only while the clock screen is open. When you go to another screen, it goes quiet.",
+      "⏳ No Sudden Talking: When you open the clock, Tymio waits for the next minute before speaking.",
+      "⏱️ Smoother Timer Voice: Opening the clock while a timer is running no longer repeats the \"started\" message. It just keeps telling you the time left.",
+      "🛠️ Bug fixes and stability improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.DevDuos.animatedclock"
+  },
+  {
     "id": "3.16.0",
     "force_update": false,
     "title": "🗣️ Tymio can now speak the time! ⏰",
