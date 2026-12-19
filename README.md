@@ -25,6 +25,11 @@
       <font size="1"><b>3D ID Wallet & Card Scanner</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/3D_ID_Wallet_%26_Card_Scanner.json"><font size="1">📡 Feed</font></a>
     </td>
+     <td align="center" width="16.66%">
+      <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZxFzQftrCAbeRDYa2FEY1mb9KdfvbcD3Tb1Es6_JrFwkIq4QpNnSo051uDCuqUNyOMZRBxoB37nqiNkLmmJ9hMksg5IYI=s256-rw" width="100" height="100"><br>
+      <font size="1"><b>Aircraft Carrier: Jet Mission</b></font><br>
+      <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/Aircraft_Carrier_Jet_Mission.json"><font size="1">📡 Feed</font></a>
+    </td>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/3z-nA1Y_Hy_f2nqC0zx0vkDDgN6PjgDmAEQXleZbruwONRwiaNzA4zFIAzl7hWxpfZ4v-CfREMJcn9HNI2gd-w=s512-rw" width="100" height="100"><br>
       <font size="1"><b>All in One Habit Tracker Daily</b></font><br>
@@ -40,13 +45,13 @@
       <font size="1"><b>Custom QR</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/QR_Code_Scanner_%26_Generator.json"><font size="1">📡 Feed</font></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/exFCMg3IKVv6jqjfUlT5-ikRQUI3x2enIRYvNRKNg_AVTPDFRgOVGDU10C5Gj5PZfb9D3kz2fOgTzYHVpux92Q=s512-rw" width="100" height="100"><br>
       <font size="1"><b>DevDuo IDE: AI Code Editor</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/update.json"><font size="1">📡 Feed</font></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/_x7vdqbf6QZ6KWjVmzjE9JPZ9RnrdQn1y6a-Pen9oS6y9QwQq6_MZmua8cMJ78l9LV3Dd2aRbFELmRR9l8tht4E=s512-rw" width="100" height="100"><br>
       <font size="1"><b>DevDuo PDF Editor, Reader, OCR</b></font><br>
@@ -72,13 +77,13 @@
       <font size="1"><b>Indian Station Master</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/indian_train_master.json"><font size="1">📡 Feed</font></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/YeLFjYp4wwJ-YjTu_r6sy48xisWvD5VBClsRELSCWLiHiKHymxKfK7kp-6ocjmO159SU7TEumT8uaHOJSxUg=s256-rw" width="100" height="100"><br>
       <font size="1"><b>Local Train India</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/local-train-india-updates.json"><font size="1">📡 Feed</font></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/s7c8oRTZYmab9St-56EOkKf6zqFBmFrxyZzwLg8EyGJIpskMjbhYQVodZQr8ogfkaYcTvNwVp_X2gP24lHsaeA=s256-rw" width="100" height="100"><br>
       <font size="1"><b>Metro Driver India</b></font><br>
@@ -104,13 +109,13 @@
       <font size="1"><b>Rail Junction: Station Empire</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/Rail%20Junction%3A%20Station%20Empire.json"><font size="1">📡 Feed</font></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/WmGJ8JD5ipL3KG_HfiefMkT1Sk0AzbP0pGPGB1F9zrBSBeKnQcukm4eok4DHJTQzniX63dfiSzes1KP9le4Q=w240-h480-rw" width="100" height="100"><br>
       <font size="1"><b>Rail Maintenance India</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/Rail_Maintenance_India.json"><font size="1">📡 Feed</font></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/PSf_7c1gVKWyxJFuuVXwxFDievaG8rma1wBfV90bcm_EhXBBV5TkHKHmS3yKV7WNUPA_vLQpKqxqQG2-F8Ov=s512-rw" width="100" height="100"><br>
       <font size="1"><b>ResuMateAI: Smart Resume Tools</b></font><br>
@@ -136,14 +141,13 @@
       <font size="1"><b>SkillSprint: Learning App</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/SkillSprint_Learning_App.json"><font size="1">📡 Feed</font></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/U9EfjGYsYzqA18P2iY44iVSlqnuGoo0SzcX6ZjGOnK_Zwn9o1yHoVSOv2-SgtTu0mLutidiOyuO4XxLrCyR0XA=s256-rw" width="100" height="100"><br>
       <font size="1"><b>Train Driver India</b></font><br>
       <a href="https://github.com/Trishul-Web/devduo-apps-updates-rss-feeds/blob/main/Train_Driver_India.json"><font size="1">📡 Feed</font></a>
     </td>
-    
-  </tr>
-  <tr>
     <td align="center" width="16.66%">
       <img src="https://play-lh.googleusercontent.com/FIrBkwfgzyOz-0E1-ip0PM9Z8cxC9voXLVHRvY3faXkk9WTpr9m9_pyTy9wTN-QuA80OFJsKDhW5FlZ7DSgLKLs=s512-rw" width="100" height="100"><br>
       <font size="1"><b>Tymio: Aesthetic Clock & Timer</b></font><br>
