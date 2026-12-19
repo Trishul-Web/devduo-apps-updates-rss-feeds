@@ -1,5 +1,21 @@
 [
   {
+    "id": "3.3.0",
+    "force_update": false,
+    "title": "✨ New: Auto Info Reads Your Card for You!",
+    "message": "Version 3.3.0 saves you typing. Tap Auto and the app reads the text on the front and back of your card and puts it in the Info section for you.",
+    "points": [
+      "Auto Info: Tap the new Auto button in Project Details and the app scans your card images and fills in the text by itself.",
+      "Front and Back: The text is neatly split into FRONT and BACK sections. Cards with more pages show Page 1, Page 2 and so on.",
+      "Edit Before Saving: The scanned text opens in the Edit Info box so you can fix, add or remove anything, then tap Save.",
+      "Your Notes Are Kept: Already wrote something? The scanned text is added below your notes, nothing gets erased.",
+      "Scan Again Anytime: Use the Auto Info button inside the Edit Info box to scan again whenever you like.",
+      "Works Offline: Text is read right on your phone. No internet needed, and your card images never leave your device.",
+      "Neater Buttons: The Copy, Auto and Edit buttons now fit nicely on smaller screens. Swipe them sideways if needed."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.docu3d"
+  },
+  {
     "id": "3.2.0",
     "force_update": false,
     "title": "✂️ New: Crop and Swap Your Card Images!",
