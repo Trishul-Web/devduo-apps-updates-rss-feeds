@@ -1,5 +1,18 @@
 [
   {
+    "id": "1.21.0",
+    "force_update": false,
+    "title": "☀️ No More Dark Screen Mid-Stretch!",
+    "message": "Did your screen turn off while you were holding a stretch? Now it stays on for your whole session, so you can follow along without touching your phone.",
+    "points": [
+      "📱 Screen Stays On: Your phone won't go dark during holds or rests anymore.",
+      "🔘 Your Choice: Want it off? Tap the mic button in the player and switch off Keep Screen On. It's on by default.",
+      "💾 Remembered: Your choice is saved, so you only set it once.",
+      "🛠️ Fixes: Small improvements to make your workouts smoother."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.tenminstretch"
+  },
+  {
     "id": "1.20.0",
     "force_update": false,
     "title": "🛡️ Your Workout Progress Is Now Safe!",
