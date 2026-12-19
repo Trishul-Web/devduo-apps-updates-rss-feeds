@@ -1,5 +1,19 @@
 [
   {
+    "id": "2.0.0",
+    "force_update": false,
+    "title": "✈️ Welcome Aboard, Pilot! (v1.0.0) 🚢",
+    "message": "Aircraft Carrier: Jet Mission is ready for take-off. Launch from the deck, complete your strike and land back on your carrier.",
+    "points": [
+      "🚀 Catapult Launches: Take off from a moving aircraft carrier deck.",
+      "🎯 Strike Missions: Destroy targets with guns, missiles and bombs.",
+      "🛬 Carrier Landings: Catch the wire and land safely back on deck.",
+      "🛩️ Hangar: Unlock and fly a range of fighter jets.",
+      "📋 Daily Tasks: Complete daily orders for extra rewards."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.aircraft_carrier"
+  },
+  {
     "id": "1.0.0",
     "force_update": false,
     "title": "✈️ Welcome Aboard, Pilot! (v1.0.0) 🚢",
