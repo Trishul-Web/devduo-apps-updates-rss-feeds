@@ -1,5 +1,22 @@
 [
   {
+    "id": "2.15.0",
+    "force_update": false,
+    "title": "📄 New: Export Modes (A4, Letter, Legal)!",
+    "message": "Want to print your PDF or share it as normal pages? Use the new EXPORT MODE option above Save. Keep Continuous for one long page like before, or pick A4, Letter or Legal to get neat, print-ready pages.",
+    "points": [
+      "📄 Export Modes: Choose Continuous, A4, Letter or Legal before you save. Continuous still works exactly like before.",
+      "✂️ Smart Page Breaks: Pages are cut at empty spaces, so text lines are never split in half.",
+      "🔲 Page Margins: Turn the white border around each page on or off. Off means the website fills the whole page.",
+      "👀 See Pages First: Quick Preview now shows every page with page numbers before you save.",
+      "🖼️ Page Images: Save each page as a separate image, or share all pages at once to any app.",
+      "📥 Saves to Gallery: Long images and page images now go straight to your Gallery in the \"Web To PDF\" album. No more picking a folder.",
+      "🌐 Works in Multi-Website Merge: Merge many websites into A4, Letter or Legal pages. Each website starts on a new page.",
+      "⚡ Bug fixes and smoother performance."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.web_to_pdf"
+  },
+  {
     "id": "2.14.0",
     "force_update": false,
     "title": "📖 New: Reader Mode with Themes!",
