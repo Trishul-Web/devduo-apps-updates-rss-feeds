@@ -1,5 +1,24 @@
 [
   {
+    "id": "1.16.0",
+    "force_update": false,
+    "title": "📅 Flexible Schedules and Planning Ahead!",
+    "message": "Not every habit is daily. Now each habit can follow its own schedule, and rest days never break your streak.",
+    "points": [
+      "📅 Your Own Schedule: Set a habit for every day, chosen days like Mon, Wed, Fri, a number of times per week, every few days, or monthly.",
+      "😌 Rest Days: On days a habit is not due, its card is dimmed and marked as a rest day. Rest days never break your streak.",
+      "🎯 Weekly Targets: For habits like 3 times a week, the card shows your progress, like 2/3 this week.",
+      "🗓️ Start Date: Pick the day a habit starts when you create it. It only shows from that day.",
+      "🔮 Plan Ahead: Move to upcoming days to plan your routine. You can log a day once it arrives.",
+      "🔥 Fair Streaks: Streaks follow your schedule. Weekly habits count weeks in a row.",
+      "🔔 Smart Reminders: Reminders and streak alerts only come on days a habit is due.",
+      "🕘 Schedule History: Change a schedule anytime. Your past days keep the old schedule, and you can see what changed and when.",
+      "📊 Clearer Calendar: The calendar and Year in Pixels show rest days, missed days and the day a schedule changed.",
+      "🔒 Your Data Is Safe: All your habits, logs, streaks and settings stay exactly as they were. Existing habits stay set to every day."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.all_in_one_tracker"
+  },
+  {
     "id": "1.15.0",
     "force_update": false,
     "title": "🎯 Daily Goals, Undo and Weekly Insights!",
