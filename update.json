@@ -1,5 +1,20 @@
 [
   {
+    "id": "12.1.0",
+    "force_update": false,
+    "title": "↩️ Undo & Redo Fixed – Edit Without Fear (v12.1.0) ✨",
+    "message": "Undo and Redo now work the way you expect. Every change you type is remembered from the first letter, so you can go back and forward safely while you code.",
+    "points": [
+      "↩️ Undo Works From the Start — Undo is ready as soon as you begin typing. No need to close and reopen edit mode.",
+      "↪️ Redo Fixed — Redo no longer disappears if you tap Undo quickly after typing.",
+      "📍 Cursor Stays in Place — After Undo or Redo, the cursor stays where the change happened instead of jumping to the end of the file.",
+      "📚 Bigger Undo History — Go back up to 100 steps in both the editor and the Compiler.",
+      "🧩 Brackets Fixed — Auto-closing brackets no longer add an extra ) or } after Undo.",
+      "🔧 Stability improvements and bug fixes."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.programmingfileviewer"
+  },
+  {
     "id": "12.0.0",
     "force_update": false,
     "title": "🚀 New: Projects – Build Websites & Multi-File Code (v12.0.0) ✨",
