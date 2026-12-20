@@ -1,5 +1,19 @@
 [
     {
+        "id": "3.7.0",
+        "force_update": false,
+        "title": "⚡ Faster, Smoother, Better",
+        "message": "This update makes the app lighter and smoother. It uses less battery and works more reliably every day.",
+        "points": [
+            "⚡ Smoother Experience: The app feels faster and more responsive.",
+            "🔋 Better Battery Life: The app now uses less battery in the background.",
+            "🔒 More Privacy: The camera is used only while you are scanning.",
+            "📷 Reliable Scanning: Scanning starts smoothly whenever you come back to it.",
+            "🛠️ Fixes & Improvements: Small bug fixes and improvements all around."
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.devduo.qrcodegenerator"
+    },
+    {
         "id": "3.6.0",
         "force_update": false,
         "title": "✨ A Fresh New Welcome!",
