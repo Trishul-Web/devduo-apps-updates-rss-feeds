@@ -1,5 +1,23 @@
 [
   {
+    "id": "1.10.0",
+    "force_update": false,
+    "title": "💰 Version 1.10.0 • 2X Earnings Boost",
+    "message": "Hello, Rail Boss! A new money boost has arrived at your station. Grab it at the right moment and watch your earnings double!",
+    "points": [
+      "💰 2X Earnings Card: Every 5 minutes, a gold 2X card appears just above Live Departures.",
+      "⏱️ Be Quick: The card stays for 60 seconds. If you miss it, a new one comes after 5 minutes.",
+      "▶️ Easy Claim: Tap CLAIM and watch a short video to turn on 2X Earnings for 1 minute.",
+      "🚆 Double Pay: Every contract that finishes during that minute pays you double money, streak bonus included!",
+      "💡 Pro Tip: Claim the card when your trains are about to arrive to get the most out of it.",
+      "🔥 Streak Fix: Your streak bonus money is now properly added to your balance after every contract.",
+      "🔄 Streak Reset: Your streak now starts fresh each time you restart the game, so keep your run going!",
+      "⚡ Smoother Play: The Station screen now runs faster and smoother.",
+      "💬 Tell Us More: Spot something odd? Open Settings → Send Dispatch Feedback and we will look into it."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.american_rail_empire"
+  },
+  {
     "id": "1.9.0",
     "force_update": false,
     "title": "🔥 Version 1.9.0 • Contract Streak Bonus",
