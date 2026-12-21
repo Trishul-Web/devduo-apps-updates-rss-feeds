@@ -1,5 +1,22 @@
 [
   {
+    "id": "6.20.0",
+    "force_update": false,
+    "title": "🔍 Smart Search Is Here",
+    "message": "Can't remember where a tool is? Just type what you want to do in the new search bar on the home screen. It finds the right tool and your files in one go.",
+    "points": [
+      "🔍 One Search Bar: Tap 'What do you want to do?' at the top of the home screen and type anything, like 'make smaller', 'join' or 'sign'.",
+      "🧰 All Tools in One Place: Merge, Compress, Split, Sign, Watermark, Translate, Read Aloud and more all show up in search, even tools that are inside the editor.",
+      "⚡ Do It Now: Type a tool and a file name together, like 'sign invoice', and tap the top result. Your file opens with that tool ready.",
+      "📂 Find Your Files: Search your recent and edited files by name. You see the page count, and edited files have a small 'Edited' tag.",
+      "📄 Pick a File Fast: If a tool needs a PDF, the app shows your recent PDFs to choose from, or you can browse your phone.",
+      "🔒 Still Private: Locked files still ask for your passcode or fingerprint before they open.",
+      "✍️ Typing Mistakes Are OK: Even if you type 'comprss' instead of 'compress', search still finds the right tool.",
+      "🔧 Under-the-hood stability and performance improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.pdfviewer"
+  },
+  {
     "id": "6.19.0",
     "force_update": false,
     "title": "🔍 Compare Two PDFs",
