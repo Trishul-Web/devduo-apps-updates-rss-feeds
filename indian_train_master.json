@@ -1,5 +1,19 @@
 [
   {
+    "id": "1.11.0",
+    "force_update": false,
+    "title": "EASY TO READ COIN REWARDS!",
+    "message": "Your Welcome Back reward is now easier to read. Big coin numbers are shown in a short form, so 14400 coins now shows as 14.4K.",
+    "points": [
+      "🪙 Short Coin Numbers: Your Welcome Back coins now show as 1.1K, 1.1M or 1.1B instead of long numbers.",
+      "👀 Clearer Buttons: The Collect and 2X buttons now show your coins in the same short form.",
+      "✅ Same Coins: Only the look has changed. You still get every coin you earned.",
+      "🌙 Earn While Away: Your station keeps earning for up to 24 hours when the game is closed.",
+      "🎁 Double It: Watch an ad on the Welcome Back screen to collect 2X coins."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.train_traffic_manager"
+  },
+  {
     "id": "1.10.0",
     "force_update": false,
     "title": "NEW: 2X RUSH HOUR BOOST!",
