@@ -1,5 +1,19 @@
 [
   {
+    "id": "6.14.1",
+    "force_update": false,
+    "title": "📚 Clearer Course Names! ✨",
+    "message": "Exam practice courses now have simple, clear names so you can easily see what each course teaches. Your progress is safe.",
+    "points": [
+      "📚 Clearer Course Names: Exam practice courses now have simple names that show what you will learn.",
+      "🗂️ Exam Skills Practice: All these courses are now grouped under one easy-to-find category.",
+      "✅ Progress Kept: Your lessons, test scores and certificates stay just as they were.",
+      "ℹ️ New Disclaimer Option: Find it anytime in Profile.",
+      "🚀 Smoother Experience: Small bug fixes and performance improvements."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.skillsprint"
+  },
+  {
     "id": "6.12.0",
     "force_update": false,
     "title": "🔥 See All Trending Courses! 📚",
