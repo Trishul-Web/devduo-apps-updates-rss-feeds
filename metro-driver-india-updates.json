@@ -1,5 +1,20 @@
 [
   {
+    "id": "2.1.0",
+    "force_update": false,
+    "title": "🌧️ Better Rain and More Metro Fun!",
+    "message": "Rain now looks more natural. Update the game, then keep driving, earning coins and collecting your daily rewards.",
+    "points": [
+      "🌧️ Better Rain: Raindrops are now smaller and finer, so rainy trips look more real.",
+      "⭐ Endless Levels: Keep driving! A new city is waiting for you in every level.",
+      "🪙 Coins: Earn coins on every trip, up to 2K per trip. Watch a short ad to get 2x.",
+      "🚇 Metro Yard: Use your coins to buy the metro you like.",
+      "🎁 Daily Rewards: Claim your daily streak, play 5 missions and open 5 treasure boxes every day.",
+      "🛠️ Build a Metro: Finish 30 missions and the metro is yours."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.metro_driver_india"
+  },
+  {
     "id": "2.0.0",
     "force_update": false,
     "title": "🏆 Big Update: Levels, Coins and Daily Rewards!",
