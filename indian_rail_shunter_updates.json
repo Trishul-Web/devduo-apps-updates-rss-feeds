@@ -1,5 +1,18 @@
 [
   {
+    "id": "1.9.0",
+    "force_update": false,
+    "title": "🚄 Version 1.9.0 • Get Coins for Every Train!",
+    "message": "Station Master, we fixed a coin problem! Some fast trains that run without a separate engine, like the Premier Express, gave no coins if you sent them to maintenance after all passengers got off. Now you get your coins every time, whether you send the train early or late.",
+    "points": [
+      "🪙 Coins Fixed: Fast trains now always pay when sent to maintenance.",
+      "👑 Full Premier Reward: Premier trains pay their full amount.",
+      "📈 Upgrades Count: Your revenue upgrades are added to these coins.",
+      "🚉 Easy to Collect: Tap the coin badge on the platform after the train leaves."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.indian_rail_shunter"
+  },
+  {
     "id": "1.8.0",
     "force_update": false,
     "title": "🚂 Version 1.8.0 • Pick Any Shunter!",
