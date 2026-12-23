@@ -1,5 +1,18 @@
 [
   {
+    "id": "2.2.0",
+    "force_update": false,
+    "title": "🚆 Upgrade Your Trains & Set Your Goal (v2.2.0)",
+    "message": "Make your trains quicker and easier to stop! You can also pick your next dream train and see how close you are to getting it.",
+    "points": [
+      "⚡ Upgrade your trains. Use coins in the Garage to improve speed pick-up and braking.",
+      "🎯 Set a goal train. Choose the train you want and see how many more coins you need.",
+      "🚉 Pick your train in Career. Drive any train you own in every level.",
+      "🛠️ Endless run fix. Your total distance is now saved correctly after every run."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.local_train_india"
+  },
+  {
     "id": "2.1.0",
     "force_update": false,
     "title": "🔧 Build Trains Faster & Cleaner Coins (v2.1.0)",
