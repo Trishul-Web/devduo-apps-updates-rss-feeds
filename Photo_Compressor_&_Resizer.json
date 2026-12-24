@@ -1,4 +1,18 @@
-[ 
+[
+  {
+    "id": "1.20.0",
+    "force_update": false,
+    "title": "🖼️ PNG Is Here!",
+    "message": "You can now save your photos as PNG. Logos, stickers and signatures with a transparent background stay transparent. The app also picks the best format for you.",
+    "points": [
+      "🖼️ New PNG Option: Save as PNG in both Single and Batch, along with JPG and WEBP.",
+      "✨ Picked for You: Open a transparent photo and PNG is selected by itself. You can change it anytime.",
+      "📚 Auto in Batch: Add different photos together and the app picks the right format for each one.",
+      "✂️ Crop Safely: Transparent photos now stay transparent after you crop them.",
+      "✅ Correct File Type: Saved photos now always have the right file type, so they open and upload more easily."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.photocompressor"
+  },
   {
     "id": "1.19.0",
     "force_update": false,
