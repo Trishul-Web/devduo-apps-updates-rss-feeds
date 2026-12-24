@@ -1,5 +1,19 @@
 [
   {
+      "id": "2.21.0",
+      "force_update": false,
+      "title": "Read Your Saved News Anywhere! 📖",
+      "message": "Your saved articles now work much better without internet. Save a story, go offline, and keep reading. We also made the news reader easier to use.",
+      "points": [
+        "📖 Better Offline Reading: Saved articles now stay on your phone and no longer disappear when you have no internet.",
+        "⚡ Instant Save: Your article is saved the moment you tap Save. The full story then downloads in the background.",
+        "🔧 Old Saves Completed: If an older saved article is missing its full story, open it once with internet and Newszio will try to save it for offline reading.",
+        "↔️ Easy Reader Buttons: The buttons at the top of the reader now scroll left and right, with arrows to show you there is more.",
+        "✨ Bug Fixes & Polish: Fixed the reader's top bar on smaller screens. Some websites do not allow full offline saving, so those stories show a short description."
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.devduo.devduonewszio"
+  },
+  {
       "id": "2.20.0",
       "force_update": false,
       "title": "A Smarter Feed Just for You! 🎯",
