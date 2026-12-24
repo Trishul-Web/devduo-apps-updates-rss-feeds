@@ -1,5 +1,22 @@
 [
   {
+    "id": "9.3.0",
+    "force_update": false,
+    "title": "🔐 Hidden Apps: Now Better Protected!",
+    "message": "Your hidden apps settings are now locked with your password or fingerprint. And if you ever forget your password, you can reset it in a few easy steps.",
+    "points": [
+      "🔐 Stronger Protection: Opening or changing your hidden apps list in Settings now asks for your password or fingerprint.",
+      "🛡️ Safe Password Changes: Nobody can change or turn off your password without confirming it is you.",
+      "🔑 Forgot Password?: Tap the new option, confirm your phone's screen lock, and choose a new password.",
+      "👆 Fingerprint Check: We test your fingerprint or phone lock before turning it on, so you know it works.",
+      "⏰ Protected Schedules: Adding or changing a Scheduled Auto-Hide now needs your password too.",
+      "✍️ No Typing Mistakes: Enter your new password twice, so you always save the right one.",
+      "⌨️ Keyboard Fix: The keyboard no longer closes while you type your password.",
+      "📱 Tip: Keep a screen lock on your phone, so you can reset your password anytime."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.smoothlauncher"
+  },
+  {
     "id": "9.2.0",
     "force_update": false,
     "title": "🔁 Swap Suggestions: Replace the Habit!",
