@@ -1,5 +1,19 @@
 [
   {
+    "id": "1.27.0",
+    "force_update": false,
+    "title": "🔗 New Update: Add Profile Links & Job Location! 🚀",
+    "message": "Your resume can now show more about you. Add your LinkedIn, GitHub or website, plus the location of each job, and see them in every template.",
+    "points": [
+      "🔗 Profile & Website Links: Add LinkedIn, GitHub, Behance or any link in Personal Info.",
+      "📍 Job Location: Add a city or 'Remote' for every job in Experience.",
+      "📞 Contact Details Everywhere: Your email and phone now show in all templates.",
+      "✨ Cleaner Links: Long links look short and neat in your PDF.",
+      "🤖 Smarter AI Tools: AI can now see your links when checking your resume."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduos.resumateai"
+  },
+  {
     "id": "1.26.0",
     "force_update": false,
     "title": "⚡ New Update: Faster Chat with Resume! 🚀",
