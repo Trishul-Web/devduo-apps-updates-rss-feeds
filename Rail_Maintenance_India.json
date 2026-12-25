@@ -1,5 +1,21 @@
 [
   {
+    "id": "1.4.0",
+    "force_update": false,
+    "title": "🚂 Choose Your Own Engine (v1.4.0) ✨",
+    "message": "Pick the engine you like and change the location before you start your work.",
+    "points": [
+      "🚂 Choose Your Engine — Tap Change in the job details and pick the engine for your work train.",
+      "🗂️ Easy Filters — Switch between All, Diesel and Electric to find your engine quickly.",
+      "🔗 Big WAG-12 Engine — Both parts now run joined together as one powerful engine.",
+      "📍 Change Location — Want a different place? Tap Change to get a new random location.",
+      "🎬 Short Ad to Change — Watch a short ad to change the engine or location. Premium players need no ads.",
+      "📋 Better Manual Tasks — See the full job details first, then start the work.",
+      "🔧 Bug fixes and smoother play."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.railway_maintenance_india"
+  },
+  {
     "id": "1.3.0",
     "force_update": false,
     "title": "🎮 New DevDuo Apps Hub (v1.3.0) ✨",
