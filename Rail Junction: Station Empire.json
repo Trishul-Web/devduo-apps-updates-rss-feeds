@@ -1,5 +1,18 @@
 [
   {
+    "id": "1.19.0",
+    "force_update": false,
+    "title": "💰 Safer Coins Update! 🚂",
+    "message": "Welcome to Version 1.19.0! Every coin you earn now stays safe, even while you are collecting.",
+    "points": [
+      "💰 No More Lost Coins: If new coins arrive while your vault is open, they now stay safe inside it.",
+      "📦 Collect What You Want: Pick only some batches and the rest will wait in the vault for next time.",
+      "🚉 Works Everywhere: Fixed for Station, Terminal, Coach, Loco, Shops, Metro and Road.",
+      "⚡ Better & Stable: General improvements and bug fixes for a smoother ride."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.railjunction"
+  },
+  {
     "id": "1.18.0",
     "force_update": false,
     "title": "🎵 Smoother Music Update! 🚂",
