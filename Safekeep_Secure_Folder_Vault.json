@@ -1,5 +1,21 @@
 [
      {
+       "id": "8.4.0",
+       "title": "Travel Mode Is Here ✈️",
+       "message": "Travelling or giving your phone to someone? Hide your private profiles, folders and files in one go. Your Master Key brings everything back.",
+       "points": [
+         "✈️ Travel Mode: Go to Profile & Settings, choose what to hide, then turn it on.",
+         "📁 You Choose: Hide a whole profile, a folder or just one file. Your last choices stay selected for next time.",
+         "🔓 Unlock for One Session: See everything with your Master Key. It hides again when you leave the app.",
+         "✏️ Edit Anytime: Change your hidden items without turning Travel Mode off.",
+         "🔐 Safer Backups: File and folder names inside backups are now encrypted. Please make a new backup after updating.",
+         "🐞 Bug Fix: Plan prices now load properly, even on slow internet.",
+         "🛠️ Small fixes and better performance."
+       ],
+       "url": "https://play.google.com/store/apps/details?id=com.devduos.encryptedphotosvideoshider",
+       "force_update": false
+     },
+     {
        "id": "8.3.0",
        "title": "Edit Your Folders Freely ✏️",
        "message": "Renaming a folder or changing its emoji is now free for everyone. Keep your vault neat and easy to find, with no upgrade needed.",
