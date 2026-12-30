@@ -1,5 +1,20 @@
 [
   {
+    "id": "1.17.0",
+    "force_update": false,
+    "title": "🔒 Safer Locked Items",
+    "message": "Your private items are now better protected. No one can delete a locked item without your PIN, and one wrong tap can no longer delete a save in Roulette.",
+    "points": [
+      "🔒 PIN Needed to Delete: Deleting a locked item now asks for your PIN first. No PIN, no delete.",
+      "🙈 Stays Hidden: You can delete a locked item without showing what is inside it.",
+      "🎲 Safer Roulette: The delete button now asks \"Delete item?\" first, so a wrong tap won't remove anything.",
+      "🔐 Roulette Asks for PIN Too: Locked items in Roulette also need your PIN before you can delete them.",
+      "🛡️ Locks Again When You Leave: After you leave the app and come back, Edit, Share and Delete ask for your PIN again on locked items.",
+      "📂 Works Everywhere: The same protection works in Home, Folders, Favorites and Insights."
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.devduo.saveanything"
+  },
+  {
     "id": "1.16.0",
     "force_update": false,
     "title": "🖼️ Add Your Own Cover Images",
